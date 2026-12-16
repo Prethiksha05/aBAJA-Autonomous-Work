@@ -1,0 +1,1128 @@
+{
+    "abaja_aeb": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_aeb",
+        "nodes": [
+            {
+                "file": "object_distance_estimator_node.py",
+                "publishers": [
+                    {
+                        "type": "ObjectDistanceArray",
+                        "topic": "/object_distances"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "DetectedObjectArray",
+                        "topic": "/detections"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "mock_object_publisher_node.py",
+                "publishers": [
+                    {
+                        "type": "DetectedObjectArray",
+                        "topic": "/detections"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "object_distance_m",
+                    "object_class",
+                    "publish_hz",
+                    "enabled"
+                ]
+            },
+            {
+                "file": "aeb_controller_node.py",
+                "publishers": [
+                    {
+                        "type": "AEBStatus",
+                        "topic": "/aeb_status"
+                    },
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/aeb_control_cmd"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "TTCStatus",
+                        "topic": "/ttc_status"
+                    },
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "ttc_calculator_node.py",
+                "publishers": [
+                    {
+                        "type": "TTCStatus",
+                        "topic": "/ttc_status"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "ObjectDistanceArray",
+                        "topic": "/object_distances"
+                    },
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_aeb/object_distance_estimator_node.py",
+            "abaja_aeb/mock_object_publisher_node.py",
+            "abaja_aeb/__init__.py",
+            "abaja_aeb/aeb_controller_node.py",
+            "abaja_aeb/ttc_calculator_node.py",
+            "abaja_aeb/__pycache__/object_distance_estimator_node.cpython-312.pyc",
+            "abaja_aeb/__pycache__/ttc_calculator_node.cpython-312.pyc",
+            "abaja_aeb/__pycache__/aeb_controller_node.cpython-312.pyc",
+            "abaja_aeb/__pycache__/__init__.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_aeb"
+        ],
+        "dependencies": [
+            "rclpy",
+            "abaja_interfaces",
+            "sensor_msgs"
+        ]
+    },
+    "abaja_logging": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_logging",
+        "nodes": [
+            {
+                "file": "safety_supervisor_node.py",
+                "publishers": [
+                    {
+                        "type": "SafetyState",
+                        "topic": "/safety_state"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    },
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    },
+                    {
+                        "type": "DbwStatus",
+                        "topic": "/dbw_status"
+                    },
+                    {
+                        "type": "LaneState",
+                        "topic": "/lane_state"
+                    },
+                    {
+                        "type": "AEBStatus",
+                        "topic": "/aeb_status"
+                    },
+                    {
+                        "type": "TTCStatus",
+                        "topic": "/ttc_status"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "data_logger_node.py",
+                "publishers": [],
+                "subscribers": [
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    },
+                    {
+                        "type": "DbwStatus",
+                        "topic": "/dbw_status"
+                    },
+                    {
+                        "type": "LaneState",
+                        "topic": "/lane_state"
+                    },
+                    {
+                        "type": "AEBStatus",
+                        "topic": "/aeb_status"
+                    },
+                    {
+                        "type": "TTCStatus",
+                        "topic": "/ttc_status"
+                    },
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/control_cmd"
+                    },
+                    {
+                        "type": "DetectedObjectArray",
+                        "topic": "/detections"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "system_dashboard_node.py",
+                "publishers": [],
+                "subscribers": [
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    },
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    },
+                    {
+                        "type": "DbwStatus",
+                        "topic": "/dbw_status"
+                    },
+                    {
+                        "type": "LaneState",
+                        "topic": "/lane_state"
+                    },
+                    {
+                        "type": "AEBStatus",
+                        "topic": "/aeb_status"
+                    },
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/control_cmd"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_logging/safety_supervisor_node.py",
+            "abaja_logging/__init__.py",
+            "abaja_logging/data_logger_node.py",
+            "abaja_logging/system_dashboard_node.py",
+            "abaja_logging/__pycache__/data_logger_node.cpython-312.pyc",
+            "abaja_logging/__pycache__/safety_supervisor_node.cpython-312.pyc",
+            "abaja_logging/__pycache__/__init__.cpython-312.pyc",
+            "abaja_logging/__pycache__/system_dashboard_node.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_logging"
+        ],
+        "dependencies": [
+            "abaja_interfaces"
+        ]
+    },
+    "abaja_vehicle_state": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_vehicle_state",
+        "nodes": [
+            {
+                "file": "vehicle_dashboard_node.py",
+                "publishers": [],
+                "subscribers": [
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    },
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "battery_monitor_node.py",
+                "publishers": [
+                    {
+                        "type": "BatteryStatus",
+                        "topic": "/battery_status"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "wheel_speed_node.py",
+                "publishers": [
+                    {
+                        "type": "WheelSpeed",
+                        "topic": "/wheel_speed"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "vehicle_state_node.py",
+                "publishers": [
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "steering_feedback_node.py",
+                "publishers": [
+                    {
+                        "type": "SteeringFeedback",
+                        "topic": "/steering_feedback"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "mode_status_node.py",
+                "publishers": [
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "state_estimator_node.py",
+                "publishers": [
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_vehicle_state/vehicle_dashboard_node.py",
+            "abaja_vehicle_state/battery_monitor_node.py",
+            "abaja_vehicle_state/wheel_speed_node.py",
+            "abaja_vehicle_state/vehicle_state_node.py",
+            "abaja_vehicle_state/steering_feedback_node.py",
+            "abaja_vehicle_state/mode_status_node.py",
+            "abaja_vehicle_state/__init__.py",
+            "abaja_vehicle_state/state_estimator_node.py",
+            "abaja_vehicle_state/__pycache__/state_estimator_node.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/vehicle_dashboard_node.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/battery_monitor_node.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/wheel_speed_node.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/mode_status_node.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/__init__.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/vehicle_state_node.cpython-312.pyc",
+            "abaja_vehicle_state/__pycache__/steering_feedback_node.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_vehicle_state"
+        ],
+        "dependencies": [
+            "nav_msgs",
+            "abaja_interfaces"
+        ]
+    },
+    "abaja_description": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_description",
+        "nodes": [],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "CMakeLists.txt",
+            "worlds/abaja_track.sdf",
+            "worlds/abaja_lane_track.sdf",
+            "meshes/README.md",
+            "launch/display.launch.py",
+            "launch/gazebo.launch.py",
+            "rviz/abaja_display.rviz",
+            "rviz/abaja_nav.rviz",
+            "urdf/wheels.xacro",
+            "urdf/abaja_buggy.urdf.xacro",
+            "urdf/materials.xacro",
+            "urdf/sensors.xacro",
+            "urdf/chassis.xacro"
+        ],
+        "dependencies": [
+            "joint_state_publisher_gui",
+            "robot_state_publisher",
+            "urdf",
+            "xacro",
+            "launch_ros",
+            "joint_state_publisher",
+            "ros_gz_bridge",
+            "ros_gz_sim",
+            "ros_gz",
+            "rviz2",
+            "launch"
+        ]
+    },
+    "abaja_perception": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_perception",
+        "nodes": [
+            {
+                "file": "radar_perception_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "sim_camera_viewer_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "object_detection_node.py",
+                "publishers": [
+                    {
+                        "type": "DetectedObjectArray",
+                        "topic": "/detections"
+                    },
+                    {
+                        "type": "Image",
+                        "topic": "/annotated_image"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "Image",
+                        "topic": "/camera/image_raw"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "confidence_threshold"
+                ]
+            },
+            {
+                "file": "camera_node.py",
+                "publishers": [
+                    {
+                        "type": "Image",
+                        "topic": "/camera/image_raw"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "camera_index"
+                ]
+            },
+            {
+                "file": "detection_recorder_node.py",
+                "publishers": [],
+                "subscribers": [
+                    {
+                        "type": "Image",
+                        "topic": "/annotated_image"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "detection_display_node.py",
+                "publishers": [],
+                "subscribers": [
+                    {
+                        "type": "Image",
+                        "topic": "/annotated_image"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_perception/radar_perception_node.py",
+            "abaja_perception/sim_camera_viewer_node.py",
+            "abaja_perception/object_detection_node.py",
+            "abaja_perception/camera_node.py",
+            "abaja_perception/detection_recorder_node.py",
+            "abaja_perception/__init__.py",
+            "abaja_perception/detection_display_node.py",
+            "abaja_perception/__pycache__/camera_node.cpython-312.pyc",
+            "abaja_perception/__pycache__/sim_camera_viewer_node.cpython-312.pyc",
+            "abaja_perception/__pycache__/detection_display_node.cpython-312.pyc",
+            "abaja_perception/__pycache__/detection_recorder_node.cpython-312.pyc",
+            "abaja_perception/__pycache__/radar_perception_node.cpython-312.pyc",
+            "abaja_perception/__pycache__/__init__.cpython-312.pyc",
+            "abaja_perception/__pycache__/object_detection_node.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_perception"
+        ],
+        "dependencies": [
+            "abaja_interfaces",
+            "sensor_msgs",
+            "cv_bridge"
+        ]
+    },
+    "abaja_planning": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_planning",
+        "nodes": [
+            {
+                "file": "traffic_signal_logic_node.py",
+                "publishers": [
+                    {
+                        "type": "Bool",
+                        "topic": "/traffic_signal_stop"
+                    },
+                    {
+                        "type": "String",
+                        "topic": "/traffic_signal_status"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "stop_line_x",
+                    "stop_zone_entry_x",
+                    "past_stop_line_x",
+                    "publish_rate_hz"
+                ]
+            },
+            {
+                "file": "traffic_light_sim_node.py",
+                "publishers": [
+                    {
+                        "type": "String",
+                        "topic": "/traffic_light_state"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "green_duration_s",
+                    "yellow_duration_s",
+                    "red_duration_s",
+                    "initial_state",
+                    "publish_rate_hz"
+                ]
+            },
+            {
+                "file": "path_planner_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "nav_cmd_to_control_cmd_node.py",
+                "publishers": [
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/nav_control_cmd"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "max_speed_mps",
+                    "angular_to_steering"
+                ]
+            },
+            {
+                "file": "waypoint_mission_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "waypoints_file",
+                    "use_sim_time"
+                ]
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_planning/traffic_signal_logic_node.py",
+            "abaja_planning/traffic_light_sim_node.py",
+            "abaja_planning/__init__.py",
+            "abaja_planning/path_planner_node.py",
+            "abaja_planning/nav_cmd_to_control_cmd_node.py",
+            "abaja_planning/waypoint_mission_node.py",
+            "abaja_planning/__pycache__/traffic_light_sim_node.cpython-312.pyc",
+            "abaja_planning/__pycache__/nav_cmd_to_control_cmd_node.cpython-312.pyc",
+            "abaja_planning/__pycache__/traffic_signal_logic_node.cpython-312.pyc",
+            "abaja_planning/__pycache__/__init__.cpython-312.pyc",
+            "abaja_planning/__pycache__/path_planner_node.cpython-312.pyc",
+            "abaja_planning/__pycache__/waypoint_mission_node.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_planning"
+        ],
+        "dependencies": [
+            "tf2_ros",
+            "nav_msgs",
+            "rclpy",
+            "std_msgs",
+            "geometry_msgs",
+            "abaja_interfaces",
+            "tf2_geometry_msgs",
+            "python3-yaml",
+            "nav2_msgs",
+            "sensor_msgs"
+        ]
+    },
+    "abaja_lane_detection": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_lane_detection",
+        "nodes": [
+            {
+                "file": "lane_tracker_node.py",
+                "publishers": [
+                    {
+                        "type": "LaneState",
+                        "topic": "/lane_state"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "LaneMarking",
+                        "topic": "/lane_markings"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "min_lane_confidence",
+                    "image_center_x"
+                ]
+            },
+            {
+                "file": "lane_detector_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "lane_detection_node.py",
+                "publishers": [
+                    {
+                        "type": "LaneMarking",
+                        "topic": "/lane_markings"
+                    },
+                    {
+                        "type": "Image",
+                        "topic": "/lane_debug_image"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "Image",
+                        "topic": "/camera/image_raw"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "roi_top",
+                    "roi_bottom",
+                    "lane_threshold",
+                    "debug_view"
+                ]
+            },
+            {
+                "file": "lka_controller_node.py",
+                "publishers": [
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/lka_control_cmd"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "LaneState",
+                        "topic": "/lane_state"
+                    },
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_lane_detection/lane_tracker_node.py",
+            "abaja_lane_detection/lane_detector_node.py",
+            "abaja_lane_detection/__init__.py",
+            "abaja_lane_detection/lane_detection_node.py",
+            "abaja_lane_detection/lka_controller_node.py",
+            "abaja_lane_detection/__pycache__/lane_detector_node.cpython-312.pyc",
+            "abaja_lane_detection/__pycache__/lane_tracker_node.cpython-312.pyc",
+            "abaja_lane_detection/__pycache__/lka_controller_node.cpython-312.pyc",
+            "abaja_lane_detection/__pycache__/__init__.cpython-312.pyc",
+            "abaja_lane_detection/__pycache__/lane_detection_node.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_lane_detection"
+        ],
+        "dependencies": [
+            "abaja_interfaces",
+            "sensor_msgs",
+            "cv_bridge"
+        ]
+    },
+    "abaja_teleop": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_teleop",
+        "nodes": [
+            {
+                "file": "sim_controller.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "keyboard_teleop.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_teleop/sim_controller.py",
+            "abaja_teleop/__init__.py",
+            "abaja_teleop/keyboard_teleop.py",
+            "abaja_teleop/__pycache__/sim_controller.cpython-312.pyc",
+            "abaja_teleop/__pycache__/__init__.cpython-312.pyc",
+            "abaja_teleop/__pycache__/keyboard_teleop.cpython-312.pyc",
+            "resource/abaja_teleop",
+            "launch/teleop.launch.py"
+        ],
+        "dependencies": [
+            "rclpy",
+            "geometry_msgs"
+        ]
+    },
+    "abaja_dbw_bridge": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_dbw_bridge",
+        "nodes": [
+            {
+                "file": "dbw_interface_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_dbw_bridge/dbw_interface_node.py",
+            "abaja_dbw_bridge/__init__.py",
+            "abaja_dbw_bridge/__pycache__/dbw_interface_node.cpython-312.pyc",
+            "abaja_dbw_bridge/__pycache__/__init__.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_dbw_bridge"
+        ],
+        "dependencies": []
+    },
+    "abaja_safety": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_safety",
+        "nodes": [
+            {
+                "file": "safety_monitor_node.py",
+                "publishers": [],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "abaja_safety/__init__.py",
+            "abaja_safety/safety_monitor_node.py",
+            "abaja_safety/__pycache__/safety_monitor_node.cpython-312.pyc",
+            "abaja_safety/__pycache__/__init__.cpython-312.pyc",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_safety"
+        ],
+        "dependencies": []
+    },
+    "abaja_dbw": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_dbw",
+        "nodes": [
+            {
+                "file": "cmd_vel_to_dbw_node.py",
+                "publishers": [
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/teleop_control_cmd"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "steer_by_wire_node.py",
+                "publishers": [
+                    {
+                        "type": "Float32",
+                        "topic": "/steering_cmd"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "DbwCmd",
+                        "topic": "/dbw_cmd"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "brake_by_wire_node.py",
+                "publishers": [
+                    {
+                        "type": "Float32",
+                        "topic": "/brake_cmd"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "DbwCmd",
+                        "topic": "/dbw_cmd"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "dbw_manager_node.py",
+                "publishers": [
+                    {
+                        "type": "DbwCmd",
+                        "topic": "/dbw_cmd"
+                    },
+                    {
+                        "type": "DbwStatus",
+                        "topic": "/dbw_status"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/control_cmd"
+                    },
+                    {
+                        "type": "ModeStatus",
+                        "topic": "/mode_status"
+                    },
+                    {
+                        "type": "VehicleState",
+                        "topic": "/vehicle_state"
+                    },
+                    {
+                        "type": "Bool",
+                        "topic": "/emergency_stop"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "startup_grace_seconds"
+                ]
+            },
+            {
+                "file": "throttle_by_wire_node.py",
+                "publishers": [
+                    {
+                        "type": "Float32",
+                        "topic": "/throttle_cmd"
+                    }
+                ],
+                "subscribers": [
+                    {
+                        "type": "DbwCmd",
+                        "topic": "/dbw_cmd"
+                    }
+                ],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "dbw_to_cmd_vel_node.py",
+                "publishers": [
+                    {
+                        "type": "Twist",
+                        "topic": "/cmd_vel"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": [
+                    "max_speed_mps",
+                    "steering_to_angular"
+                ]
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_dbw",
+            "abaja_dbw/cmd_vel_to_dbw_node.py",
+            "abaja_dbw/steer_by_wire_node.py",
+            "abaja_dbw/__init__.py",
+            "abaja_dbw/brake_by_wire_node.py",
+            "abaja_dbw/dbw_manager_node.py",
+            "abaja_dbw/throttle_by_wire_node.py",
+            "abaja_dbw/dbw_to_cmd_vel_node.py",
+            "abaja_dbw/__pycache__/cmd_vel_to_dbw_node.cpython-312.pyc",
+            "abaja_dbw/__pycache__/throttle_by_wire_node.cpython-312.pyc",
+            "abaja_dbw/__pycache__/dbw_to_cmd_vel_node.cpython-312.pyc",
+            "abaja_dbw/__pycache__/brake_by_wire_node.cpython-312.pyc",
+            "abaja_dbw/__pycache__/__init__.cpython-312.pyc",
+            "abaja_dbw/__pycache__/steer_by_wire_node.cpython-312.pyc",
+            "abaja_dbw/__pycache__/dbw_manager_node.cpython-312.pyc"
+        ],
+        "dependencies": [
+            "abaja_interfaces",
+            "geometry_msgs"
+        ]
+    },
+    "abaja_control": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_control",
+        "nodes": [
+            {
+                "file": "vehicle_controller_node.py",
+                "publishers": [
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/control_cmd"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            },
+            {
+                "file": "control_mux_node.py",
+                "publishers": [
+                    {
+                        "type": "ControlCmd",
+                        "topic": "/control_cmd"
+                    }
+                ],
+                "subscribers": [],
+                "services": [],
+                "clients": [],
+                "parameters": []
+            }
+        ],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "test/test_copyright.py",
+            "test/test_flake8.py",
+            "test/test_pep257.py",
+            "resource/abaja_control",
+            "abaja_control/__init__.py",
+            "abaja_control/vehicle_controller_node.py",
+            "abaja_control/control_mux_node.py",
+            "abaja_control/__pycache__/control_mux_node.cpython-312.pyc",
+            "abaja_control/__pycache__/vehicle_controller_node.cpython-312.pyc",
+            "abaja_control/__pycache__/__init__.cpython-312.pyc"
+        ],
+        "dependencies": [
+            "abaja_interfaces"
+        ]
+    },
+    "abaja_interfaces": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces",
+        "nodes": [],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "CMakeLists.txt",
+            "msg/DbwCmd.msg",
+            "msg/VehicleState.msg",
+            "msg/ObjectDistance.msg",
+            "msg/DetectedObjectArray.msg",
+            "msg/ModeStatus.msg",
+            "msg/ControlCmd.msg",
+            "msg/SafetyState.msg",
+            "msg/SteeringFeedback.msg",
+            "msg/ObjectDistanceArray.msg",
+            "msg/AEBStatus.msg",
+            "msg/WheelSpeed.msg",
+            "msg/BatteryStatus.msg",
+            "msg/DbwStatus.msg",
+            "msg/LaneMarking.msg",
+            "msg/LaneState.msg",
+            "msg/DetectedObject.msg",
+            "msg/TTCStatus.msg"
+        ],
+        "dependencies": [
+            "std_msgs",
+            "rosidl_default_runtime"
+        ]
+    },
+    "abaja_bringup": {
+        "path": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_bringup",
+        "nodes": [],
+        "launch_files": [],
+        "files": [
+            "package.xml",
+            "setup.py",
+            "setup.cfg",
+            "resource/abaja_bringup",
+            "launch/stage5_lane.launch.py",
+            "launch/stage4_perception.launch.py",
+            "launch/stage8_navigation.launch.py",
+            "launch/stage3_dbw.launch.py",
+            "launch/stage2_3_4_bringup.launch.py",
+            "launch/full_autonomy_gazebo_nav.launch.py",
+            "launch/bringup.launch.py",
+            "launch/stage6_aeb.launch.py",
+            "launch/stage7_sim_only.launch.py",
+            "launch/stage2_vehicle_state.launch.py",
+            "launch/sim_bringup.launch.py",
+            "launch/autonomy_bringup.launch.py",
+            "launch/stage7_full_system.launch.py",
+            "config/nav2_params.yaml",
+            "config/mission_waypoints.yaml",
+            "config/traffic_signal_config.yaml",
+            "config/slam_toolbox.yaml",
+            "abaja_bringup/__init__.py"
+        ],
+        "dependencies": [
+            "launch_ros",
+            "ros_gz_bridge",
+            "slam_toolbox",
+            "joint_state_publisher_gui",
+            "robot_state_publisher",
+            "nav2_bringup",
+            "ros_gz_sim",
+            "abaja_dbw",
+            "abaja_vehicle_state",
+            "abaja_safety",
+            "nav2_msgs",
+            "abaja_teleop",
+            "xacro",
+            "abaja_planning",
+            "rviz2",
+            "launch",
+            "abaja_description",
+            "abaja_control",
+            "abaja_logging"
+        ]
+    }
+}

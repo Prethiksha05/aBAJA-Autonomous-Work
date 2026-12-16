@@ -1,0 +1,27 @@
+{
+  "package_name": "abaja_interfaces",
+  "output_dir": "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_generator_type_description/abaja_interfaces",
+  "idl_tuples": [
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/ControlCmd.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/VehicleState.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/WheelSpeed.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/SteeringFeedback.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/BatteryStatus.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/ModeStatus.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/DbwCmd.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/DbwStatus.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/DetectedObject.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/DetectedObjectArray.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/LaneMarking.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/LaneState.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/ObjectDistance.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/ObjectDistanceArray.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/TTCStatus.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/AEBStatus.idl",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/build/abaja_interfaces/rosidl_adapter/abaja_interfaces:msg/SafetyState.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

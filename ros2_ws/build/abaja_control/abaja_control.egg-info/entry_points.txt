@@ -1,0 +1,3 @@
+[console_scripts]
+control_mux_node = abaja_control.control_mux_node:main
+vehicle_controller_node = abaja_control.vehicle_controller_node:main

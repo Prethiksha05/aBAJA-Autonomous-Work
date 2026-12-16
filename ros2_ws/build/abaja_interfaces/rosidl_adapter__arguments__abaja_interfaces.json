@@ -1,0 +1,22 @@
+{
+  "package_name": "abaja_interfaces",
+  "non_idl_tuples": [
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/ControlCmd.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/VehicleState.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/WheelSpeed.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/SteeringFeedback.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/BatteryStatus.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/ModeStatus.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/DbwCmd.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/DbwStatus.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/DetectedObject.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/DetectedObjectArray.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/LaneMarking.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/LaneState.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/ObjectDistance.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/ObjectDistanceArray.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/TTCStatus.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/AEBStatus.msg",
+    "/home/prabhu/Documents/Prabhu/Intelligence_ABAJA-26/ros2_ws/src/abaja_interfaces:msg/SafetyState.msg"
+  ]
+}
